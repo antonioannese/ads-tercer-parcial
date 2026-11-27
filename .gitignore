@@ -1,0 +1,11 @@
+out/
+logs/
+.DS_Store
+*.class
+!genes/clases/**/*.class
+.idea/
+*.iml
+*.mov
+herramientas/
+Entregables Proyecto del Tercer Parcial/
+Script_Video.pdf

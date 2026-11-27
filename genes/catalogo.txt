@@ -1,0 +1,10 @@
+# servicio|version|clase
+# El programa base no contiene estas clases. Se cargan desde genes/clases.
+SUMA|1.0|edu.computodistribuido.ads.gen.SumaV1
+SUMA|1.1|edu.computodistribuido.ads.gen.SumaV11
+RESTA|1.0|edu.computodistribuido.ads.gen.RestaV1
+RESTA|1.1|edu.computodistribuido.ads.gen.RestaV11
+MULTIPLICACION|1.0|edu.computodistribuido.ads.gen.MultiplicacionV1
+MULTIPLICACION|1.1|edu.computodistribuido.ads.gen.MultiplicacionV11
+DIVISION|1.0|edu.computodistribuido.ads.gen.DivisionV1
+DIVISION|1.1|edu.computodistribuido.ads.gen.DivisionV11
